@@ -1,0 +1,9 @@
+<resources>
+    <!-- Base application theme. -->
+    <style name="Theme.GOGRABApps" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">#1D2F2E</item>
+        <item name="colorSecondary">#2E5E58</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
+</resources>
